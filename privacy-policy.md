@@ -16,7 +16,7 @@ Stn Mizan only keeps records. It does not give medical advice.
 
 Developer: STN Mizan
 
-Questions: write to us at https://github.com/Tanvir1681/stn-mizan-updates/issues
+Questions: write to us at https://github.com/STN-Studio-All/stn-mizan-updates/issues
 
 ---
 
@@ -36,4 +36,4 @@ Stn Mizan শুধু হিসাব রাখার অ্যাপ। এট
 
 ডেভেলপার: STN Mizan
 
-প্রশ্ন থাকলে এখানে লিখুন: https://github.com/Tanvir1681/stn-mizan-updates/issues
+প্রশ্ন থাকলে এখানে লিখুন: https://github.com/STN-Studio-All/stn-mizan-updates/issues
