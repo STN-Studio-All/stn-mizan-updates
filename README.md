@@ -10,3 +10,5 @@ The Stn Mizan app for Android reads [`version.json`](version.json) to find out w
 | `force_update` | `true` when everyone has to update |
 | `update_url` | Page to download from. While it is empty, the app shows nothing |
 | `release_notes` | What is new, by language |
+
+[Privacy policy](privacy-policy.md)
