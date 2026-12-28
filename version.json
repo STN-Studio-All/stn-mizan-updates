@@ -1,9 +1,9 @@
 {
-  "latest_build_number": 28,
-  "latest_version": "1.0.28",
+  "latest_build_number": 30,
+  "latest_version": "1.0.30",
   "min_supported_build_number": 28,
   "force_update": false,
-  "update_url": "",
+  "update_url": "https://stn-mizan.en.uptodown.com/android",
   "release_notes": {
     "en": "First public release.",
     "bn": "প্রথম পাবলিক সংস্করণ।",
