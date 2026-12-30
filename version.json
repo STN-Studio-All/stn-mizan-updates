@@ -1,21 +1,21 @@
 {
-  "latest_build_number": 30,
-  "latest_version": "1.0.30",
+  "latest_build_number": 31,
+  "latest_version": "1.0.31",
   "min_supported_build_number": 28,
   "force_update": false,
   "update_url": "https://stn-mizan.en.uptodown.com/android",
   "release_notes": {
-    "en": "First public release.",
-    "bn": "প্রথম পাবলিক সংস্করণ।",
-    "ar": "أول إصدار عام.",
-    "ur": "پہلا عوامی ورژن۔",
-    "hi": "पहला सार्वजनिक संस्करण।",
-    "id": "Rilis publik pertama.",
-    "ms": "Keluaran awam pertama.",
-    "tr": "İlk herkese açık sürüm.",
-    "fr": "Première version publique.",
-    "es": "Primera versión pública.",
-    "de": "Erste öffentliche Version.",
-    "fa": "نخستین نسخه عمومی."
+    "en": "A sky that follows the prayer times, halal scan with the camera, 7-day rewards and home screen widgets.",
+    "bn": "ওয়াক্ত অনুযায়ী বদলানো আকাশ, ক্যামেরায় হালাল স্ক্যান, ৭ দিনের পুরস্কার আর হোম স্ক্রিনের উইজেট।",
+    "ar": "سماء تتغير مع أوقات الصلاة، وفحص الحلال بالكاميرا، ومكافآت ٧ أيام، وأدوات للشاشة الرئيسية.",
+    "ur": "نماز کے وقت کے ساتھ بدلتا آسمان، کیمرے سے حلال اسکین، 7 دن کے انعام اور ہوم اسکرین ویجیٹس۔",
+    "hi": "नमाज़ के समय के साथ बदलता आसमान, कैमरे से हलाल स्कैन, 7 दिन के इनाम और होम स्क्रीन विजेट।",
+    "id": "Langit yang mengikuti waktu salat, pindai halal dengan kamera, hadiah 7 hari, dan widget layar utama.",
+    "ms": "Langit yang mengikut waktu solat, imbas halal dengan kamera, ganjaran 7 hari dan widget skrin utama.",
+    "tr": "Namaz vakitlerine göre değişen gökyüzü, kamerayla helal tarama, 7 günlük ödüller ve ana ekran widget’ları.",
+    "fr": "Un ciel qui suit les heures de prière, le scan halal, des récompenses sur 7 jours et des widgets d’écran d’accueil.",
+    "es": "Un cielo que sigue las horas de oración, escáner halal con la cámara, premios de 7 días y widgets de inicio.",
+    "de": "Ein Himmel, der den Gebetszeiten folgt, Halal-Scan mit der Kamera, 7-Tage-Belohnungen und Widgets.",
+    "fa": "آسمانی که با اوقات نماز تغییر می‌کند، اسکن حلال با دوربین، پاداش ۷ روزه و ویجت‌های صفحه اصلی."
   }
 }
